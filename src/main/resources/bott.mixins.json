@@ -1,0 +1,1 @@
+{"required":true,"package":"com.bottmc.client.mixin","compatibilityLevel":"JAVA_25","client":["Held","HeldState","Thrown","ThrownState","Crystal","Pop"],"injectors":{"defaultRequire":1}}
